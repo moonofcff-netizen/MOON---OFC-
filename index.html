@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MOON - OFC DRAG IOS</title>
+  <style>
+    body {background:transparent;font-family:Arial;color:#fff;}
+    .ayimgui{position:fixed;width:240px;height:200px;top:calc(50% - 100px);left:calc(50% - 120px);
+      background:rgba(40,40,40,.9);border-radius:10px;overflow:hidden;z-index:999;}
+    .aytitle{height:30px;background:#ff6688;display:flex;align-items:center;padding-left:10px;font-size:14px;color:#fff;}
+    .aybody{padding:12px;height:calc(100% - 30px);overflow:auto;}
+    .aytab span{display:inline-block;padding:4px 10px;margin-bottom:10px;border-radius:6px;background:#ff66cc;color:#fff;font-weight:bold;}
+    .option{display:flex;align-items:center;margin:8px 0;}
+    .label{margin-left:10px;color:#fff;font-size:14px;}
+    .switch{position:relative;display:inline-block;width:42px;height:22px;}
+    .switch input{display:none;}
+    .slider{position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background-color:#888;transition:.3s;border-radius:22px;}
+    .slider:before{position:absolute;content:"";height:18px;width:18px;left:2px;bottom:2px;background:white;transition:.3s;border-radius:50%;}
+    input:checked + .slider{background-color:#4CAF50;}
+    input:checked + .slider:before{transform: translateX(20px);}
+  </style>
+</head>
+<body>
+<div id="app">
+  <div class="ayimgui">
+    <div class="aytitle">TIKTOK - MOON OFC HS </div>
+    <div class="aybody">
+      <div class="aytab"><span>ACTIVATE MENU</span></div>
+
+      TG @sakbabymama
+      <div class="option">
+        <label class="switch">
+          <input type="checkbox" id="c13" onclick="fs6(this)">
+          <span class="slider"></span>
+        </label>
+        <span class="label">DRAG HS IOS</span>
+      </div>
+
+    </div>
+  </div>
